@@ -189,6 +189,21 @@ npm run build
 
 ## Screenshots
 
-- *Dashboard Overview & Route Comparison Cards* — 3 color-coded corridor cards with distance, duration, average risk score, and Recommended / Unsafe badges.
-- *Interactive Corridor Map & Weather Heatmap* — React Leaflet map with OpenStreetMap tiles, Canvas corridor heatmap gradient, and clickable checkpoint popups.
-- *48-Hour Forecast Slider & Analytics* — Synchronized Recharts risk distribution & wind/rain/snow charts responding to the 0–48 hour departure offset slider.
+
+### 1. Main Dashboard
+![Main Dashboard](screenshots/dashboard.png)
+
+### 2. Route Evaluation
+![Route Evaluation](screenshots/route-evaluation.png)
+
+### 3. Weather and Safety Analysis
+![Weather and Safety Analysis](screenshots/weather-analysis.png)
+
+## Live Demo
+
+[Open Weather-Aware Truck Routing](https://weather-aware-truck-routing-tau-seven.vercel.app/)
+
+## Source Code
+
+[GitHub Repository](https://github.com/jaishreethangavel/weather-aware-truck-routing)
+
